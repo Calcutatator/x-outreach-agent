@@ -1,0 +1,42 @@
+{
+  "name": "x-outreach-agent",
+  "description": "Autonomous X discovery, multi-channel outreach (DM + email), and deterministic negotiation with guardrails",
+  "version": "1.0.0",
+  "author": {
+    "name": "james"
+  },
+  "keywords": [
+    "lucid-agents",
+    "daydreams",
+    "x-api",
+    "agentmail",
+    "outreach",
+    "negotiation",
+    "creator",
+    "sponsorship"
+  ],
+  "skills": "./skills",
+  "entrypoints": [
+    "x_outreach_bootstrap",
+    "discover_leads",
+    "plan_outreach",
+    "send_outreach",
+    "ingest_replies_x",
+    "agentmail_ingest_event",
+    "decide_next",
+    "agentmail_send_reply"
+  ],
+  "requires": {
+    "runtime": "lucid-agents",
+    "packages": ["zod@^3.24", "svix", "ioredis"]
+  },
+  "env": [
+    "AGENTMAIL_API_KEY",
+    "AGENTMAIL_WEBHOOK_SECRET",
+    "X_BEARER_TOKEN",
+    "X_USER_ACCESS_TOKEN",
+    "OPENCLAW_BASE_URL",
+    "OPENCLAW_HOOK_TOKEN",
+    "REDIS_URL"
+  ]
+}
